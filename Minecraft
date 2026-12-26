@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Открыть Minecraft</title>
+  <meta http-equiv="refresh" content="1;url=minecraft://">
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px;">
+  <p>Пробуем открыть Minecraft Bedrock...</p>
+  <a href="minecraft://">Нажми, если игра не открылась</a>
+  <script>
+    setTimeout(() => { window.location.href = "minecraft://"; }, 200);
+  </script>
+</body>
+</html>
